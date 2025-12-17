@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SketchRoom Live</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom scrollbar for a cleaner sketch look */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #fff;
+        border-left: 2px solid #000;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #000;
+        border: 1px solid #fff;
+      }
+      body {
+        cursor: crosshair;
+      }
+      
+      /* Pet Interaction Animations */
+      @keyframes happy-jump {
+        0% { transform: scale(1, 1) translateY(0); }
+        25% { transform: scale(1.15, 0.85) translateY(0); }
+        45% { transform: scale(0.9, 1.1) translateY(-20px); }
+        65% { transform: scale(1.05, 0.95) translateY(-5px); }
+        85% { transform: scale(0.95, 1.05) translateY(0); }
+        100% { transform: scale(1, 1) translateY(0); }
+      }
+
+      .animate-happy-jump {
+        animation: happy-jump 0.6s ease-out;
+      }
+
+      /* Transparency Grid for Drawing Pad */
+      .transparency-grid {
+        background-color: #ffffff;
+        background-image: linear-gradient(45deg, #eee 25%, transparent 25%),
+          linear-gradient(-45deg, #eee 25%, transparent 25%),
+          linear-gradient(45deg, transparent 75%, #eee 75%),
+          linear-gradient(-45deg, transparent 75%, #eee 75%);
+        background-size: 20px 20px;
+        background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-50 text-black overflow-hidden selection:bg-black selection:text-white">
+    <div id="root"></div>
+  </body>
+</html>

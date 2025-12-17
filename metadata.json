@@ -1,0 +1,5 @@
+{
+  "name": "SketchRoom Live",
+  "description": "A minimalist, black-and-white isometric room designer where you can draw furniture or generate it with AI, featuring live roaming pets.",
+  "requestFramePermissions": []
+}
